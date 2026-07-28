@@ -1,0 +1,693 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>HackNova 2026 | Hackathon</title>
+
+    <link rel="stylesheet" href="Hacknova_style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@600;700;800&family=Space+Grotesk:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+
+    <link href="https://unpkg.com/aos@2.3.4/dist/aos.css" rel="stylesheet">
+
+</head>
+
+<body>
+
+    <div id="loader">
+        <h1>HackNova 2026</h1>
+    </div>
+
+    <nav>
+
+        <div class="logo">
+
+            <div class="logo-mark" aria-hidden="true">
+                <svg viewBox="0 0 64 64" role="img" aria-label="HackNova logo">
+                    <defs>
+                        <linearGradient id="logoGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+                            <stop offset="0%" stop-color="#ffffff"></stop>
+                            <stop offset="100%" stop-color="#7dd3fc"></stop>
+                        </linearGradient>
+                    </defs>
+                    <path d="M18 18h28l10 10v8l-10 10H18L8 28v-8z" fill="none" stroke="url(#logoGradient)" stroke-width="3"></path>
+                    <path d="M24 24h16v16H24z" fill="url(#logoGradient)" opacity="0.18"></path>
+                    <path d="M24 24l8-8 8 8M24 40l8 8 8-8" stroke="url(#logoGradient)" stroke-width="2.4" fill="none" stroke-linecap="round"></path>
+                    <circle cx="32" cy="32" r="3.5" fill="#ffffff"></circle>
+                </svg>
+            </div>
+
+            <span class="logo-text">HACK<span>NOVA</span></span>
+
+        </div>
+
+        <ul id="menu">
+
+            <li><a href="#home">Home</a></li>
+
+            <li><a href="#about">About</a></li>
+
+            <li><a href="#schedule">Schedule</a></li>
+
+            <li><a href="#prizes">Prizes</a></li>
+
+            <li><a href="#sponsors">Sponsors</a></li>
+
+            <li><a href="#register">Register</a></li>
+
+        </ul>
+
+        <div class="right-icons">
+
+           <div class="theme-clock">
+
+    <div class="live-time">
+        <span class="live-dot"></span>
+        <span id="clock">00:00:00</span>
+    </div>
+
+    <button id="theme-btn">
+        <i class="fa-solid fa-moon"></i>
+    </button>
+
+</div>
+
+            <div class="menu-btn">
+
+                <i class="fa-solid fa-bars"></i>
+
+            </div>
+
+        </div>
+
+    </nav>
+
+
+
+    <section class="hero" id="home">
+
+        <div class="hero-left" data-aos="fade-right">
+
+            <div class="hero-box">
+
+    <div class="corner top-left"></div>
+    <div class="corner top-right"></div>
+    <div class="corner bottom-left"></div>
+    <div class="corner bottom-right"></div>
+
+    <h1 class="hero-title">
+        BUILD THE <br>
+        <span>FUTURE</span> TODAY.
+    </h1>
+
+</div>
+
+            <p class="hero-text">
+    India's biggest <strong>36-hour Hackathon</strong>, bringing together passionate
+    developers, designers, and innovators from across the country. Collaborate with
+    brilliant minds, solve real-world challenges, learn from experienced industry
+    mentors, showcase your creativity, and transform innovative ideas into impactful
+    solutions. Compete for an exciting <strong>₹1 Lakh+ prize pool</strong>, exclusive
+    swag kits, internship opportunities, certificates, and national recognition while
+    building meaningful connections with the tech community.
+</p>
+
+            <a href="#register" class="btn">
+
+                Register Now
+
+            </a>
+
+        </div>
+
+        <div class="hero-right" data-aos="zoom-in">
+
+            <div class="countdown">
+
+                <div class="countdown-badge">⚡ HackNova 2026</div>
+
+                <h2>Starts In</h2>
+
+                <p class="countdown-subtitle">The clock is ticking for the next big build.</p>
+
+                <div class="timer">
+
+                    <div>
+
+                        <span id="days">00</span>
+
+                        <p>Days</p>
+
+                    </div>
+
+                    <div>
+
+                        <span id="hours">00</span>
+
+                        <p>Hours</p>
+
+                    </div>
+
+                    <div>
+
+                        <span id="minutes">00</span>
+
+                        <p>Minutes</p>
+
+                    </div>
+
+                    <div>
+
+                        <span id="seconds">00</span>
+
+                        <p>Seconds</p>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+<section class="stats">
+
+    <div class="stat-card participants">
+        <span>👥</span>
+        <h3>Participants</h3>
+        <h1>1000+</h1>
+        <ul>
+            <li>Students from 50+ Colleges</li>
+            <li>Developers & Designers</li>
+            <li>Networking Opportunities</li>
+        </ul>
+    </div>
+
+    <div class="stat-card duration">
+        <span>⏱</span>
+        <h3>Hackathon</h3>
+        <h1>48 Hrs</h1>
+        <ul>
+            <li>Non-stop Coding</li>
+            <li>Mentor Support</li>
+            <li>Final Pitch</li>
+        </ul>
+    </div>
+
+    <div class="stat-card mentors">
+        <span>🎓</span>
+        <h3>Mentors</h3>
+        <h1>30+</h1>
+        <ul>
+            <li>Industry Experts</li>
+            <li>1-on-1 Guidance</li>
+            <li>Technical Reviews</li>
+        </ul>
+    </div>
+
+    
+
+</section>
+
+    <section class="about" id="about">
+
+    <div class="section-title">
+        <h2>About The Hackathon</h2>
+        <p>
+            Build innovative solutions, collaborate with talented minds, and compete
+            in India's biggest student hackathon.
+        </p>
+    </div>
+
+    <div class="about-grid">
+
+        <div class="about-card innovation">
+            <span><i class="fa-solid fa-lightbulb"></i></span>
+
+            <h3>Innovation</h3>
+
+            <p>
+                Solve real-world challenges with creative ideas and transform them
+                into impactful digital solutions.
+            </p>
+
+            <ul>
+                <li>Real Problem Statements</li>
+                <li>Creative Thinking</li>
+                <li>Prototype Development</li>
+            </ul>
+
+        </div>
+
+        <div class="about-card collaboration">
+            <span><i class="fa-solid fa-users"></i></span>
+
+            <h3>Collaboration</h3>
+
+            <p>
+                Work alongside talented developers, designers, and innovators while
+                learning from experienced mentors.
+            </p>
+
+            <ul>
+                <li>Build Strong Teams</li>
+                <li>Industry Mentorship</li>
+                <li>Networking Sessions</li>
+            </ul>
+
+        </div>
+
+        <div class="about-card opportunity">
+            <span><i class="fa-solid fa-rocket"></i></span>
+
+            <h3>Opportunity</h3>
+
+            <p>
+                Showcase your skills, compete for exciting rewards, and unlock
+                internship and career opportunities.
+            </p>
+
+            <ul>
+                <li>₹1 Lakh+ Prize Pool</li>
+                <li>Certificates</li>
+                <li>Internships & Recognition</li>
+            </ul>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+    <!-- Schedule -->
+
+   <section id="schedule">
+
+    <div class="section-title">
+        <h2>Event Schedule</h2>
+        <p>
+            Your complete 36-hour hackathon journey, from registration to the grand finale.
+        </p>
+    </div>
+
+    <div class="timeline">
+
+        <div class="event">
+            <div class="event-number">01</div>
+            <div class="event-content">
+                <span>08:00 AM</span>
+                <h3>Registration & Check-In</h3>
+                <p>Complete verification, receive your welcome kit, and meet fellow participants.</p>
+            </div>
+        </div>
+
+        <div class="event">
+            <div class="event-number">02</div>
+            <div class="event-content">
+                <span>09:30 AM</span>
+                <h3>Opening Ceremony</h3>
+                <p>Welcome address, theme reveal, sponsor introduction, and hackathon briefing.</p>
+            </div>
+        </div>
+
+        <div class="event">
+            <div class="event-number">03</div>
+            <div class="event-content">
+                <span>10:30 AM</span>
+                <h3>Hacking Begins</h3>
+                <p>Start building innovative solutions with your team.</p>
+            </div>
+        </div>
+
+        <div class="event">
+            <div class="event-number">04</div>
+            <div class="event-content">
+                <span>08:00 PM</span>
+                <h3>Mentorship Sessions</h3>
+                <p>Receive guidance from industry experts and technical mentors.</p>
+            </div>
+        </div>
+
+        <div class="event">
+            <div class="event-number">05</div>
+            <div class="event-content">
+                <span>Day 2</span>
+                <h3>Project Submission</h3>
+                <p>Finalize your prototype and submit it for judging.</p>
+            </div>
+        </div>
+
+        <div class="event">
+            <div class="event-number">06</div>
+            <div class="event-content">
+                <span>Final Day</span>
+                <h3>Pitch & Prize Distribution</h3>
+                <p>Present your solution before the judges and celebrate the winners.</p>
+            </div>
+        </div>
+
+    </div>
+
+</section>
+
+
+
+    <!-- Prize -->
+
+    <section id="prizes" class="prizes">
+
+    <div class="section-title">
+        <h2>🏆 Prize Pool</h2>
+        <p>
+            Compete with talented innovators and win exciting cash prizes,
+            exclusive goodies, certificates, and internship opportunities.
+        </p>
+    </div>
+
+    <div class="grand-prize">
+
+        <h3>Total Prize Pool</h3>
+
+        <h1>₹1,00,000+</h1>
+
+        <p>
+            Cash Rewards • Swags • Internship Opportunities • Certificates
+        </p>
+
+    </div>
+
+    <div class="prize-grid">
+
+        <div class="prize-card gold">
+
+            <span>🥇</span>
+
+            <h3>Champion</h3>
+
+            <h1>₹50,000</h1>
+
+            <ul>
+                <li>Cash Prize</li>
+                <li>Winner Trophy</li>
+                <li>Certificate</li>
+                <li>Exclusive Swag Kit</li>
+            </ul>
+
+        </div>
+
+        <div class="prize-card silver">
+
+            <span>🥈</span>
+
+            <h3>Runner Up</h3>
+
+            <h1>₹25,000</h1>
+
+            <ul>
+                <li>Cash Prize</li>
+                <li>Certificate</li>
+                <li>Swag Kit</li>
+            </ul>
+
+        </div>
+
+        <div class="prize-card bronze">
+
+            <span>🥉</span>
+
+            <h3>Second Runner Up</h3>
+
+            <h1>₹10,000</h1>
+
+            <ul>
+                <li>Cash Prize</li>
+                <li>Certificate</li>
+                <li>Swag Kit</li>
+            </ul>
+
+        </div>
+
+    </div>
+
+    <div class="special-awards">
+
+    <div class="award-heading">
+        <h2>🌟 Special Recognition Awards</h2>
+
+        <p>
+            Apart from the main prizes, outstanding teams will also be recognized
+            for excellence in innovation, design, impact, and technical implementation.
+        </p>
+    </div>
+
+    <div class="award-container">
+
+        <div class="award-card ai">
+
+            <div class="award-icon">
+                🤖
+            </div>
+
+            <h3>Best AI Solution</h3>
+
+            <p>
+                Awarded to the team that develops the most impactful Artificial
+                Intelligence solution.
+            </p>
+
+            <span>₹8,000 + Certificate</span>
+
+        </div>
+
+        <div class="award-card ui">
+
+            <div class="award-icon">
+                🎨
+            </div>
+
+            <h3>Best UI/UX Design</h3>
+
+            <p>
+                Recognizes the most visually appealing and user-friendly interface.
+            </p>
+
+            <span>₹5,000 + Certificate</span>
+
+        </div>
+
+        <div class="award-card innovation">
+
+            <div class="award-icon">
+                💡
+            </div>
+
+            <h3>Innovation Award</h3>
+
+            <p>
+                For the most creative and unique solution presented during the
+                hackathon.
+            </p>
+
+            <span>₹5,000 + Trophy</span>
+
+        </div>
+
+        <div class="award-card impact">
+
+            <div class="award-icon">
+                🌍
+            </div>
+
+            <h3>Social Impact</h3>
+
+            <p>
+                Awarded to the project creating meaningful positive impact on society.
+            </p>
+
+            <span>₹5,000 + Certificate</span>
+
+        </div>
+
+    </div>
+
+</div>
+
+
+    <!-- Sponsors -->
+<section id="sponsors">
+
+    <div class="section-title">
+        <h2>Our Sponsors</h2>
+        <p>
+            Proudly supported by leading technology companies, innovation partners,
+            and developer communities empowering the next generation of creators.
+        </p>
+    </div>
+
+    <div class="sponsor-grid">
+
+        <div class="sponsor-card platinum">
+            <span><i class="fa-solid fa-crown"></i></span>
+            <h3>Title Sponsor</h3>
+            <h1>Google</h1>
+            <p>Driving innovation with AI, Cloud, and Developer Technologies.</p>
+        </div>
+
+        <div class="sponsor-card gold">
+            <span><i class="fa-solid fa-medal"></i></span>
+            <h3>Gold Sponsor</h3>
+            <h1>Microsoft</h1>
+            <p>Empowering developers with Azure, GitHub, and AI tools.</p>
+        </div>
+
+        <div class="sponsor-card silver">
+            <span><i class="fa-solid fa-laptop-code"></i></span>
+            <h3>Technology Partner</h3>
+            <h1>GitHub</h1>
+            <p>Version control, collaboration, and open-source innovation.</p>
+        </div>
+
+        <div class="sponsor-card community">
+            <span><i class="fa-solid fa-users"></i></span>
+            <h3>Community Partner</h3>
+            <h1>Devfolio</h1>
+            <p>Connecting developers with hackathons and startup opportunities.</p>
+        </div>
+
+    </div>
+
+</section>
+
+
+    <section id="register">
+
+    <div class="register-container">
+
+        <div class="register-info">
+
+            <span class="register-badge">
+                Club Recruitment Open
+            </span>
+
+            <h2>Join the Club. Build with Purpose.</h2>
+
+            <p>
+                We’re looking for curious, ambitious students who love creating,
+                learning, and solving real problems. Be part of a community that
+                values innovation, collaboration, and leadership from day one.
+            </p>
+
+            <div class="register-features">
+
+                <div>
+                    <i class="fa-solid fa-circle-check"></i>
+                    Creative Thinkers
+                </div>
+
+                <div>
+                    <i class="fa-solid fa-circle-check"></i>
+                    Team Players
+                </div>
+
+                <div>
+                    <i class="fa-solid fa-circle-check"></i>
+                    Future Leaders
+                </div>
+
+                <div>
+                    <i class="fa-solid fa-circle-check"></i>
+                    Growth-Oriented Minds
+                </div>
+
+            </div>
+
+        </div>
+
+        <form id="form">
+
+            <h3>Application Form</h3>
+            <p class="form-intro">Tell us a bit about yourself and what excites you.</p>
+
+            <input type="text" placeholder="Full Name" required>
+
+            <input type="email" placeholder="Email Address" required>
+
+            <input type="text" placeholder="College Name">
+
+            <input type="text" placeholder="Interested Domain (AI / Web / App / Design)">
+
+            <textarea placeholder="Why do you want to join this club?" required></textarea>
+
+            <button type="submit">
+                Apply Now →
+            </button>
+
+        </form>
+
+    </div>
+
+</section>
+
+
+
+    <footer>
+
+        <h2>HackNova 2026</h2>
+
+        <p>
+
+            Innovate • Collaborate • Create
+
+        </p>
+
+        <div class="social">
+
+            <i class="fab fa-github"></i>
+
+            <i class="fab fa-linkedin"></i>
+
+            <i class="fab fa-instagram"></i>
+
+            <i class="fab fa-discord"></i>
+
+        </div>
+
+        <p>
+
+            © 2026 HackNova. All Rights Reserved.
+
+        </p>
+
+    </footer>
+
+
+
+    <button id="topBtn">
+
+        ↑
+
+    </button>
+
+
+
+    <script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+
+    <script src="Hacknova_javascript.js"></script>
+    
+
+</body>
+
+</html>
